@@ -1,0 +1,205 @@
+
+# LEGO Mania — Repository Initialization
+
+Initialize the GitHub repository `https://github.com/knebiolo/lego_mania` as a structured engineering workspace for designing, documenting, constructing, and programming custom LEGO Technic mechanical and robotic systems.
+
+## Project objectives
+
+The long-term objective is to construct a modular, motorized LEGO Technic vehicle incorporating increasingly complex mechanical and robotic subsystems, including:
+
+- Multi-speed mechanical transmission.
+- Drivetrain and differentials.
+- Modular chassis.
+- Conventional and alternative steering systems.
+- Mechanical walking mechanisms using Klann and Jansen linkages.
+- Crab-walking capability.
+- Articulated crane.
+- Deployable stabilizers and outriggers.
+- Telescoping and retractable mechanical assemblies.
+- Interchangeable motorized accessories.
+- Programmable robotic control systems.
+
+The transmission is the first development priority. Other subsystems will be developed incrementally.
+
+## Repository structure
+
+Establish the following directory structure:
+
+```text
+lego_mania/
+├── README.md
+├── AGENTS.md
+├── .gitignore
+├── .gitattributes
+├── docs/
+│   ├── architecture.md
+│   ├── design_standards.md
+│   ├── interface_standards.md
+│   └── roadmap.md
+├── models/
+│   ├── transmission/
+│   ├── drivetrain/
+│   ├── chassis/
+│   ├── steering/
+│   ├── locomotion/
+│   │   ├── klann/
+│   │   └── jansen/
+│   ├── crane/
+│   ├── outriggers/
+│   ├── accessories/
+│   └── integrated_vehicle/
+├── parts/
+│   ├── inventory.csv
+│   ├── procurement.csv
+│   └── bills_of_materials/
+├── robotics/
+│   ├── firmware/
+│   ├── controllers/
+│   ├── sensors/
+│   ├── actuators/
+│   ├── communications/
+│   └── simulations/
+├── tools/
+│   ├── ldraw/
+│   ├── kinematics/
+│   └── inventory/
+├── tests/
+│   ├── mechanical/
+│   └── robotics/
+└── templates/
+    ├── subsystem_specification.md
+    ├── mechanical_test.md
+    └── bill_of_materials.csv
+```
+
+## Digital mechanical design
+
+BrickLink Studio is the primary CAD environment.
+
+Support the following file formats:
+
+- `.io` — native BrickLink Studio models.
+- `.ldr` — LDraw models.
+- `.mpd` — multipart LDraw assemblies.
+- `.dat` — custom LDraw parts.
+- `.csv` — parts inventories and bills of materials.
+- `.pdf` — assembly instructions.
+- `.png` — assembly renders and engineering diagrams.
+
+Treat native Studio files as binary artifacts. Where practical, maintain corresponding LDraw exports to facilitate programmatic generation, inspection, modification, and version comparison.
+
+Each mechanical subsystem should eventually contain:
+
+- Native Studio model.
+- LDraw export.
+- Engineering specification.
+- Bill of materials.
+- Assembly instructions.
+- Mechanical test results.
+- Revision history.
+
+Do not generate placeholder CAD models or invent LEGO part identifiers.
+
+## Engineering standards
+
+Document the following conventions:
+
+- Standard LEGO Technic hole spacing: 8 mm.
+- Standard Technic coordinate system, with explicitly defined longitudinal, lateral, and vertical axes.
+- LDraw units and coordinate transformations.
+- Axle lengths expressed in LEGO units.
+- Gear ratios and rotational direction.
+- Mechanical degrees of freedom.
+- Motor mounting interfaces.
+- Structural mounting interfaces.
+- Static and dynamic clearance requirements.
+- Modular subsystem envelopes.
+- Load paths and structural reinforcement.
+
+Do not establish fixed vehicle dimensions or mounting patterns until the transmission architecture has been finalized.
+
+## Mechanical analysis
+
+Prepare the repository for future Python-based engineering tools supporting:
+
+- Gear ratio calculations.
+- Transmission state enumeration.
+- Torque and rotational speed estimation.
+- Linkage forward kinematics.
+- Foot trajectory analysis.
+- Mechanical advantage calculations.
+- Stability and support polygon analysis.
+- Collision and clearance checks.
+- LDraw model generation and parsing.
+- Automated bill of materials extraction.
+- Inventory reconciliation.
+
+Prefer NumPy, SciPy, Matplotlib, and pytest where appropriate. Do not introduce unnecessary dependencies during initialization.
+
+## Robotics architecture
+
+Keep the robotics layer hardware-agnostic initially.
+
+Anticipate support for:
+
+- Conventional LEGO motors.
+- LEGO Powered Up and compatible programmable hubs.
+- Pybricks.
+- External microcontrollers.
+- Motor position and velocity feedback.
+- Closed-loop PID control.
+- Coordinated multi-actuator movement.
+- Gait generation.
+- Remote control and telemetry.
+- Subsystem-level safety limits.
+
+Do not select a specific controller, communication protocol, or motor architecture until the hardware inventory and control requirements have been established.
+
+## Inventory management
+
+Create empty, documented CSV schemas for parts inventory and procurement.
+
+Include fields for:
+
+- LEGO design ID.
+- LEGO element ID.
+- BrickLink part ID.
+- Description.
+- Color.
+- Quantity owned.
+- Quantity allocated.
+- Quantity required.
+- Condition.
+- Subsystem.
+- Notes.
+
+Preserve distinctions between LEGO design IDs, element IDs, and BrickLink identifiers.
+
+## Agent instructions
+
+Create an `AGENTS.md` establishing the following development rules:
+
+1. Prioritize mechanically buildable designs over conceptual illustrations.
+2. Never invent LEGO part identifiers or assume part compatibility.
+3. Explicitly identify unverified mechanical assumptions.
+4. Preserve modularity and subsystem independence.
+5. Document all mechanical interfaces and dimensional constraints.
+6. Distinguish digitally validated designs from physically tested designs.
+7. Provide reproducible engineering calculations.
+8. Do not modify unrelated subsystems without authorization.
+9. Maintain traceability between models, specifications, and bills of materials.
+10. Treat physical testing as the final authority on mechanical performance.
+
+## Initial deliverables
+
+Initialize the repository structure, documentation, templates, inventory schemas, Git configuration, and development roadmap.
+
+Evaluate whether Git LFS is warranted for binary Studio models, rendered images, and instruction PDFs. Document the recommendation without enabling it automatically.
+
+Preserve any existing repository contents.
+
+Do not begin designing the transmission or implementing robotics software yet.
+
+Commit the initialization changes on a dedicated branch named `feature/repository-initialization`.
+
+Provide a summary of the resulting repository structure, architectural decisions, outstanding questions, and recommended next steps.

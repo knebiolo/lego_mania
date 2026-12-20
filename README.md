@@ -3,7 +3,7 @@ Repo of Stud.io files and Lego Robotics Experiments
 
 The long-term goal is a modular, motorized LEGO Technic vehicle with increasingly complex mechanical and robotic subsystems. The **transmission** is the first development priority; see the [roadmap](docs/roadmap.md).
 
-**Status:** repository initialized; transmission requirements drafted. No models, analysis code, or firmware exist yet.
+**Status:** repository initialized; transmission requirements drafted; EV3 motors tested and a bench shift controller drafted. Digital models exist, none built yet: [three-speed and four-speed gearboxes](models/transmission/specification.md#modelled-designs), a crab-walk test rig, [Klann and Jansen leg pairs](models/locomotion/leg_pairs.md), and an eight-legged [war walker](models/locomotion/klann/specification.md) that is on hold.
 
 ## Layout
 

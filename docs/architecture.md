@@ -47,7 +47,7 @@ UNVERIFIED: how completely a Studio export and re-import preserves a model, part
 
 ## Engineering tools
 
-No tools are implemented yet. Planned locations:
+Six tools exist. `tools/ldraw/bench_legs.py` generates the Klann and Jansen leg pairs. `tools/kinematics/jansen_search.py` finds Jansen legs that fit the LEGO grid. `tools/ldraw/gearboxes.py` generates the gearboxes and solves their ratios. `tools/ldraw/crab_walk_rig.py` generates and checks the outrigger test rig. `tools/ldraw/war_walker.py` does the same for the eight-legged walker and also needs SciPy and Pillow, which writes the animation. `tools/kinematics/klann_search.py` finds Klann legs that fit the LEGO grid; it needs Numba to test millions of candidates quickly. Planned locations:
 
 | Directory | Planned capability |
 | --- | --- |

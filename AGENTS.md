@@ -2,6 +2,8 @@
 
 These rules apply to AI agents and human contributors.
 
+**New AI agents:** read [.ai_journal/long_term/README.md](.ai_journal/long_term/README.md) for the current state and lessons learned.
+
 1. **Prioritize buildable designs.** A mechanically buildable design takes precedence over a conceptual illustration.
 2. **Never invent part identifiers or assume part compatibility.** Take identifiers from a catalog, a Studio/LDraw file, or the physical part. If an identifier cannot be verified, leave it blank and say so in the notes.
 3. **Identify unverified assumptions.** Mark each one `UNVERIFIED:` and state what would verify it.
