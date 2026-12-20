@@ -120,6 +120,24 @@ Motor reversal is recommended for the first build. The mechanical alternative is
 - **Power take-off:** keep the input shaft accessible ahead of stage 1, so accessories can run in neutral.
 - **Crab walking:** the drive connection is undefined until the walking mechanism is selected.
 
+## Motors and control
+
+The prototype uses the owner's LEGO MINDSTORMS EV3 kits. This choice applies to the prototype only; the robotics layer stays hardware-agnostic.
+
+| Function | Planned hardware |
+| --- | --- |
+| Drive | 1 EV3 Large Motor |
+| Stage 1 shift | 1 EV3 Medium Motor |
+| Stage 2 shift | 1 EV3 Medium Motor, or a Large Motor if only one kit is available |
+| Steering, later | 1 EV3 Large Motor |
+| Controller | 1 EV3 brick, with 4 motor ports |
+
+**Homing:** EV3 motors measure relative rotation, not absolute position. At power-up, with the drive motor stopped, each shift motor must find a known reference using a touch sensor or physical stop before any gear is engaged.
+
+**Mass:** the EV3 brick and motors are heavy for a crab-walking vehicle (R3). Weigh them, and reconsider the hardware before the walking phase.
+
+**Open:** number, version, and condition of the kits; remote-control method; programming environment.
+
 ## Unverified assumptions
 
 | Assumption | How it will be verified |
