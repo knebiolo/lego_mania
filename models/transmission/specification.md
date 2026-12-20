@@ -2,11 +2,11 @@
 
 | | |
 | --- | --- |
-| Revision | r03 (draft) |
+| Revision | r05 (draft) |
 | Validation level | CONCEPT |
 | Studio model | None yet |
-| LDraw export | None yet |
-| Bill of materials | None yet; ordered parts are in [procurement.csv](../../parts/procurement.csv) |
+| LDraw models | [three_speed.ldr](three_speed.ldr), [four_speed.ldr](four_speed.ldr) |
+| Bills of materials | [Three-speed](../../parts/bills_of_materials/transmission_three_speed.csv), [four-speed](../../parts/bills_of_materials/transmission_four_speed.csv). Ordered parts are in [procurement.csv](../../parts/procurement.csv) |
 | Assembly instructions | None yet |
 | Test records | None yet |
 
@@ -46,7 +46,59 @@ Cost is not a constraint.
 
 The order has no separate shift fork. The rotary catch is expected to move the ring directly.
 
-## Candidate layouts
+## Modelled designs
+
+Two gearboxes have been modelled, both with mechanical reverse. They replace the candidate layouts further down, which are kept for their reasoning.
+
+| | Three-speed | Four-speed |
+| --- | --- | --- |
+| Forward ratios | 2.778, 1.667, 1.000 | 3.472, 2.083, 1.250, 0.750 |
+| Reverse ratios | 2.604 | The same four |
+| Step between forward gears | 1.667 | 1.667 |
+| Shift motors | 1 | 2: one for gears, one for direction |
+| Driving rings | 2 | 3 |
+| Loaded meshes, forward | 2 | 3 |
+| Loaded meshes, reverse | 3 | 4 |
+| Size, without shaft ends | 9L x 20L x about 6L | 9L x 21L x about 6L |
+| Parts | 91 | 100 |
+
+Ratio is input speed divided by output speed. In the four-speed, the output turns against the input when going forward.
+
+**Recommendation:** build the three-speed first. It has fewer meshes and needs one shift motor, which leaves an EV3 motor free for steering.
+
+![Three-speed gearbox](three_speed.png)
+
+![Four-speed gearbox](four_speed.png)
+
+### How they work
+
+The input drives two side shafts, one slow (12 to 20 teeth) and one fast (20 to 12). Clutch gears on the output shaft mesh with both, and a driving ring locks one of them to the output.
+
+**Gear selection.** Two rotary catches share one axle, a quarter turn apart. Each quarter turn puts one ring in gear and the other in neutral:
+
+| Selector angle | Three-speed | Four-speed |
+| --- | --- | --- |
+| 0 degrees | Reverse | 1st |
+| 90 | 1st | 2nd |
+| 180 | 2nd | 3rd |
+| 270 | 3rd | 4th |
+
+**Reverse.** In the three-speed, an extra idler shaft drives its own clutch gear. In the four-speed, a third ring on the input shaft chooses a direct mesh or one through an idler shaft.
+
+**Limits that need care:**
+
+- **No wraparound.** A further quarter turn past the last gear goes straight to the first position. On the three-speed that is 3rd to reverse. Software must prevent it, and a mechanical stop is still to be designed.
+- **Cut drive power during every shift.** At rest, each position engages exactly one gear. Partway through a shift, play in the library geometry allows both rings to touch their gears briefly, so R6 is not yet proved.
+- **No true neutral.** Every rest position is in gear, except that the four-speed can rest its direction ring in the middle.
+- **Length.** Both exceed the 15L target in R11.
+
+### Checks
+
+`python tools/ldraw/gearboxes.py` regenerates the models, parts lists, and pictures. For every selector position it solves the speeds from the gears as placed, confirms that one path drives the output without locking, and checks for collisions and loose pins. It does not test strength, friction, or tooth contact. The models have not been opened in Studio, so the level stays `CONCEPT`.
+
+The selector angles and the 0.5L ring movement come from the shape of part 35188 in the LDraw library, not from a physical part.
+
+## Earlier candidate layouts
 
 At 2L shaft spacing, meshing gears must total 32 teeth. The clutch gears have 16 or 20 teeth, so the available pairs are 16:16 and 12:20, with the 20-tooth gear as the clutch gear.
 
@@ -61,7 +113,7 @@ At 2L shaft spacing, meshing gears must total 32 teeth. The clutch gears have 16
 
 Sliding-gear layouts are excluded by R10.
 
-**Leading candidate: B**, because it meets the four-speed preference. Candidate A is the fallback if B exceeds the envelope, mass, or friction that the vehicle can accept.
+Superseded by the [modelled designs](#modelled-designs). The four-speed there gives the same steps as candidate B but selects all four gears with one motor.
 
 ### Candidate B ratios
 
@@ -112,7 +164,7 @@ The rotary catch can turn continuously, so the controller needs a homing procedu
 
 ### Reverse
 
-Motor reversal is recommended for the first build. The mechanical alternative is a module ahead of the gearbox in which a driving ring selects a direct path or one with an additional mesh. It gives a reverse for every gear but adds mass and probably a third shift motor.
+Motor reversal was recommended for the first build until mechanical reverse was modelled. The alternative considered was a module ahead of the gearbox in which a driving ring selects a direct path or one with an additional mesh. It gives a reverse for every gear but adds mass and probably a third shift motor.
 
 ### Provision for later systems
 
@@ -122,34 +174,46 @@ Motor reversal is recommended for the first build. The mechanical alternative is
 
 ## Motors and control
 
-The prototype uses the owner's LEGO MINDSTORMS EV3 kits. This choice applies to the prototype only; the robotics layer stays hardware-agnostic.
+The prototype uses the owner's LEGO MINDSTORMS Education EV3 core set (45544) and expansion set. This choice applies to the prototype only; the robotics layer stays hardware-agnostic.
 
-| Function | Planned hardware |
-| --- | --- |
-| Drive | 1 EV3 Large Motor |
-| Stage 1 shift | 1 EV3 Medium Motor |
-| Stage 2 shift | 1 EV3 Medium Motor, or a Large Motor if only one kit is available |
-| Steering, later | 1 EV3 Large Motor |
-| Controller | 1 EV3 brick, with 4 motor ports |
+| Function | Hardware | Owned |
+| --- | --- | --- |
+| Drive | EV3 Large Motor | Yes |
+| Stage 1 shift | EV3 Medium Motor | Yes |
+| Stage 2 shift | EV3 Large Motor | Yes |
+| Steering, later | Fourth EV3 motor | No |
+| Homing | 2 touch sensors, one per shift stage | Yes |
+| Controller | EV3 brick, with 4 motor ports and 4 sensor ports | Yes |
 
-**Homing:** EV3 motors measure relative rotation, not absolute position. At power-up, with the drive motor stopped, each shift motor must find a known reference using a touch sensor or physical stop before any gear is engaged.
+The shift rows above match candidate B. The three-speed needs only one shift motor; the four-speed needs one for gears and one for direction. The current [shift controller](../../robotics/firmware/ev3_shift_controller/README.md) is written for candidate B and does not suit either modelled design yet.
+
+Three motors are enough for the transmission test rig. Steering needs a fourth, preferably a Medium Motor: it would take over stage 2 and release the Large Motor for steering. That fills all four motor ports, so the crane and outriggers need a second controller.
+
+**Homing:** EV3 motors measure relative rotation, not absolute position. At power-up, with the drive motor stopped, each shift motor must find a known reference using its touch sensor before any gear is engaged.
+
+**Third-party motors:** the owner also has nonprogrammable third-party motors of several sizes. They are not used for shifting because they give the EV3 no position feedback. Using one for drive would leave the controller unable to reduce power during a shift (R8) or stop on loss of signal (R9), unless an interface is added. They remain useful for bench tests.
 
 **Mass:** the EV3 brick and motors are heavy for a crab-walking vehicle (R3). Weigh them, and reconsider the hardware before the walking phase.
 
-**Open:** number, version, and condition of the kits; remote-control method; programming environment.
+**Software:** EV3 MicroPython v2.0, run from a microSD card through the VS Code extension. The first program is the [hardware check](../../robotics/firmware/ev3_hardware_check/README.md), which also defines the motor ports.
+
+**Remote control:** undecided. The options are a Bluetooth gamepad, or an infrared remote with one of the owned infrared sensors. Both are UNVERIFIED for this vehicle until tested, including how loss of signal is detected (R9).
+
+**Open:** battery condition; sensor operation; type of the four sensors reported as infrared.
 
 ## Unverified assumptions
 
 | Assumption | How it will be verified |
 | --- | --- |
 | UNVERIFIED: the rotary catch moves the 3L ring fully between engaged and neutral, at known angles | Bench test when parts arrive |
-| UNVERIFIED: two rotary catches can be linked to interlock the stage 2 rings | Studio model, then bench test |
+| UNVERIFIED: two catches on one axle never hold two gears at once during a shift | Turn the selector slowly by hand and feel for binding |
+| UNVERIFIED: 16-tooth and 20-tooth gears run well at the diagonal spacing of 1L by 2L used for reverse (2.236L, against 2.25L ideal) | Bench test |
+| UNVERIFIED: a housing of cross beams on long axles is stiff enough | Load test |
 | UNVERIFIED: 12-tooth and 20-tooth gears mesh reliably in parallel at 2L under load | Bench test |
-| UNVERIFIED: candidate B fits 9L × 15L × 7L with adequate axle support | Studio model |
-| UNVERIFIED: two loaded meshes leave enough torque to move the vehicle in 4th | Measure losses and motor torque |
+| UNVERIFIED: three loaded meshes leave enough torque to move the vehicle in 4th | Measure losses and motor torque |
 | UNVERIFIED: plastic axles and the 18948 joiners carry the 1st gear output torque | Twist test; consider metal axles if they fail |
-| UNVERIFIED: the EV3 hardware works and the kits supply enough motors | Inventory and power-on test |
-| UNVERIFIED: EV3 motors can home and position the selectors reliably | Bench test |
+| UNVERIFIED: the EV3 battery and sensors work (the brick and motors have passed) | Hardware check |
+| UNVERIFIED: EV3 motors can home and position the selectors reliably (bare motors passed; not tested with selector parts) | Bench test |
 
 ## Revision history
 
@@ -158,3 +222,5 @@ The prototype uses the owner's LEGO MINDSTORMS EV3 kits. This choice applies to 
 | r01 | 2026-12-19 | Requirements and candidate layouts | CONCEPT |
 | r02 | 2026-12-19 | Added ordered parts, envelope, and provisions. Corrected candidate B from two driving rings to three: the stage 2 clutch gears are on different shafts | CONCEPT |
 | r03 | 2026-12-19 | Selected EV3 hardware for the prototype; added homing | CONCEPT |
+| r04 | 2026-12-19 | Assigned owned EV3 hardware to functions, identified the missing steering motor, and selected EV3 MicroPython | CONCEPT |
+| r05 | 2026-12-19 | Modelled three-speed and four-speed gearboxes with mechanical reverse | CONCEPT |
