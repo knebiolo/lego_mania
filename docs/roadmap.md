@@ -19,16 +19,13 @@ Engineering tools are built when a phase needs them: gear ratios and state enume
 
 ### Needed before transmission design
 
-1. Which gears, axles, clutch and selector parts, and motors are available?
-2. How many forward speeds are needed, and is reverse mechanical or by motor reversal?
-3. Is shifting manual, motorized, or both? Must it shift under load?
-4. What are the target vehicle mass and speed?
-5. Are only genuine LEGO parts permitted, or also compatible and custom parts?
-6. What is the parts budget?
+Speeds, reverse, shifting, mass, speed, parts, and budget are answered in the [transmission specification](../models/transmission/specification.md#requirements). Still open:
+
+1. Do the selector parts work as the [specification](../models/transmission/specification.md#unverified-assumptions) assumes? Bench test them when the BrickLink order arrives, expected in late December 2026.
+2. Which motors and hubs are owned, by model number? The leading layout needs a drive motor, two shift motors with position feedback, and a hub that can run all three.
 
 ### Can wait
 
-7. Will wheels and walking linkages be interchangeable on one chassis, or separate vehicles?
-8. Which hub or microcontroller, and which programming environment?
-9. What crane payload and reach are required?
-10. When should Git LFS be enabled? See the [triggers](architecture.md#git-lfs-recommendation).
+3. Will wheels and walking linkages be interchangeable on one chassis, or separate vehicles?
+4. What crane payload and reach are required?
+5. When should Git LFS be enabled? See the [triggers](architecture.md#git-lfs-recommendation).

@@ -4,7 +4,7 @@
 - `procurement.csv`: parts to buy. One row per part, color, condition, and subsystem.
 - `bills_of_materials/<subsystem>.csv`: parts one subsystem needs, using the [template](../templates/bill_of_materials.csv).
 
-The CSV files contain only a header until real parts are recorded. Use UTF-8, commas, and double quotes around any value containing a comma.
+`inventory.csv` contains only a header until owned parts are counted. Use UTF-8, commas, and double quotes around any value containing a comma.
 
 ## Identifiers
 
@@ -36,3 +36,14 @@ Leave an unknown identifier blank and explain it in `notes`. Treat identifiers a
 | `ldraw_part_file` | Bill of materials | LDraw filename used in the model, for tracing a row to the CAD file |
 
 Quantities are whole numbers. In inventory, `quantity_allocated` must not exceed `quantity_owned`, and damaged parts must not be allocated. When an order is received, update `inventory.csv`.
+
+## General stock
+
+The owner has an effectively unlimited supply of these parts, so they are not counted in `inventory.csv` or listed for purchase:
+
+- Straight and angled liftarms, and Technic frames
+- Axles and axle connectors
+- Friction and frictionless pins
+- Bushes and half bushes
+
+Bills of materials must still list them, with verified identifiers. Check availability before relying on an unusual type, length, or color. Motors and hubs are not general stock: record each model in `inventory.csv`.

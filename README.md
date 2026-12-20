@@ -3,7 +3,7 @@ Repo of Stud.io files and Lego Robotics Experiments
 
 The long-term goal is a modular, motorized LEGO Technic vehicle with increasingly complex mechanical and robotic subsystems. The **transmission** is the first development priority; see the [roadmap](docs/roadmap.md).
 
-**Status:** repository initialized. No models, analysis code, or firmware exist yet.
+**Status:** repository initialized; transmission requirements drafted. No models, analysis code, or firmware exist yet.
 
 ## Layout
 
