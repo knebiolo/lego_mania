@@ -8,7 +8,8 @@
 
 *.csv text
 *.md  text
-*.py  text diff=python
+# The EV3 runs Linux, so scripts must keep LF line endings.
+*.py  text eol=lf diff=python
 
 # Binary artifacts: no line-ending conversion, text diff, or merge.
 *.io  binary

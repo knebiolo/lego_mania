@@ -1,1 +1,8 @@
 lego_design_id,lego_element_id,bricklink_part_id,description,color,quantity_owned,quantity_allocated,quantity_required,condition,subsystem,notes
+,,,EV3 Intelligent Brick,,1,1,1,used,transmission,From core set 45544; boots and all four motor ports work in the LEGO firmware
+,,,EV3 Large Motor,,2,2,2,used,transmission,From core set 45544; passed EV3 hardware check 2026-12-19. One drive and one shift
+,,,EV3 Medium Motor,,1,1,1,used,transmission,From core set 45544; passed EV3 hardware check 2026-12-19. Shift
+,,,EV3 Touch Sensor,,2,2,2,used,transmission,Count confirmed by owner. One per shift stage for homing
+,,,EV3 Color Sensor,,1,0,0,used,,Count confirmed by owner
+,,,EV3 Gyro Sensor,,1,0,0,used,,Count confirmed by owner
+,,,EV3 Infrared Sensor,,4,0,0,used,,Count and type reported by owner; confirm type with ev3_hardware_check

@@ -4,7 +4,7 @@
 - `procurement.csv`: parts to buy. One row per part, color, condition, and subsystem.
 - `bills_of_materials/<subsystem>.csv`: parts one subsystem needs, using the [template](../templates/bill_of_materials.csv).
 
-`inventory.csv` contains only a header until owned parts are counted. Use UTF-8, commas, and double quotes around any value containing a comma.
+`inventory.csv` currently covers only the EV3 electronics. Use UTF-8, commas, and double quotes around any value containing a comma.
 
 ## Identifiers
 
