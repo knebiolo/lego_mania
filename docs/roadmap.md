@@ -22,7 +22,7 @@ Engineering tools are built when a phase needs them: gear ratios and state enume
 Speeds, reverse, shifting, mass, speed, parts, and budget are answered in the [transmission specification](../models/transmission/specification.md#requirements). Still open:
 
 1. Do the selector parts work as the [specification](../models/transmission/specification.md#unverified-assumptions) assumes? Bench test them when the BrickLink order arrives, expected in late December 2026.
-2. Which motors and hubs are owned, by model number? The leading layout needs a drive motor, two shift motors with position feedback, and a hub that can run all three.
+2. How many EV3 kits are owned, which version (31313 or 45544), and do they work? The prototype uses EV3 for the drive motor, two shift motors, and controller.
 
 ### Can wait
 

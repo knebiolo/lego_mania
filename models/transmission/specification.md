@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Revision | r02 (draft) |
+| Revision | r03 (draft) |
 | Validation level | CONCEPT |
 | Studio model | None yet |
 | LDraw export | None yet |
@@ -108,7 +108,7 @@ Use one motor for stage 1 and one for the linked stage 2 selectors. Software com
 
 A single motor is less suitable for candidate B. Stage 1 changes at every shift, while stage 2 must stay engaged across two gears, so one motor would need an additional cam or intermittent mechanism.
 
-The rotary catch can turn continuously, so the controller needs either absolute position feedback or a homing procedure at power-up.
+The rotary catch can turn continuously, so the controller needs a homing procedure at power-up. See [Motors and control](#motors-and-control).
 
 ### Reverse
 
@@ -120,16 +120,6 @@ Motor reversal is recommended for the first build. The mechanical alternative is
 - **Power take-off:** keep the input shaft accessible ahead of stage 1, so accessories can run in neutral.
 - **Crab walking:** the drive connection is undefined until the walking mechanism is selected.
 
-## Motors and control
-
-| Function | Need | Status |
-| --- | --- | --- |
-| Drive | Remote speed control and reversal | A conventional motor can work if the selected hub can drive it |
-| Shift, 2 motors | Position feedback | Not confirmed as owned |
-| Hub | At least 3 motor outputs, with feedback on 2, before steering and other functions | Not confirmed |
-
-The owner has motors and hubs from several generations, but the parts list describes the motors on hand as nonprogrammable. Conventional motors without position sensing cannot meet R7 unless an external sensor is added. Record the model numbers before selecting hardware.
-
 ## Unverified assumptions
 
 | Assumption | How it will be verified |
@@ -140,6 +130,8 @@ The owner has motors and hubs from several generations, but the parts list descr
 | UNVERIFIED: candidate B fits 9L × 15L × 7L with adequate axle support | Studio model |
 | UNVERIFIED: two loaded meshes leave enough torque to move the vehicle in 4th | Measure losses and motor torque |
 | UNVERIFIED: plastic axles and the 18948 joiners carry the 1st gear output torque | Twist test; consider metal axles if they fail |
+| UNVERIFIED: the EV3 hardware works and the kits supply enough motors | Inventory and power-on test |
+| UNVERIFIED: EV3 motors can home and position the selectors reliably | Bench test |
 
 ## Revision history
 
@@ -147,3 +139,4 @@ The owner has motors and hubs from several generations, but the parts list descr
 | --- | --- | --- | --- |
 | r01 | 2026-12-19 | Requirements and candidate layouts | CONCEPT |
 | r02 | 2026-12-19 | Added ordered parts, envelope, and provisions. Corrected candidate B from two driving rings to three: the stage 2 clutch gears are on different shafts | CONCEPT |
+| r03 | 2026-12-19 | Selected EV3 hardware for the prototype; added homing | CONCEPT |
