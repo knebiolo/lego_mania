@@ -1,0 +1,17 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32278,Technic Liftarm Thick 1 x 15,,32278.dat,6,outriggers,Any color
+,,32526,Technic Liftarm Thick L-Shape 3 x 5,,32526.dat,8,outriggers,Any color
+,,32140,Technic Liftarm Thick L-Shape 2 x 4,,32140.dat,4,outriggers,Any color
+,,64179,Technic Frame 5 x 7 Open Center,,64179.dat,2,outriggers,Any color
+,,,Technic Liftarm Thin 1 x 3 with Axle Holes,,6632.dat,8,outriggers,Any color. BrickLink ID not verified
+,,,Technic Axle 12L,,3708.dat,3,outriggers,Any color. BrickLink ID not verified
+,,,Technic Axle 10L,,3737.dat,1,outriggers,Any color. BrickLink ID not verified
+,,4519,Technic Axle 3L,,4519.dat,4,outriggers,Any color
+,,3649,Technic Gear 40 Tooth,,3649.dat,3,outriggers,Any color
+,,3648,Technic Gear 24 Tooth,,3648b.dat,1,outriggers,Any color
+,,10928,Technic Gear 8 Tooth,,10928.dat,1,outriggers,Any color
+,,32269,Technic Gear 20 Tooth Double Bevel,,32269.dat,1,outriggers,Any color
+,,3713,Technic Bush,,3713.dat,15,outriggers,Any color
+,,4265c,Technic Half Bush,,32123b.dat,7,outriggers,Any color
+,,2780,Technic Pin 2L with Friction,,2780.dat,24,outriggers,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,12,outriggers,Any color
