@@ -1,0 +1,35 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32278,Technic Liftarm Thick 1 x 15,,32278.dat,21,locomotion/klann,Any color
+,,32526,Technic Liftarm Thick L-Shape 3 x 5,,32526.dat,10,locomotion/klann,Any color
+,,64179,Technic Frame 5 x 7 Open Center,,64179.dat,4,locomotion/klann,Any color
+,,,Technic Liftarm Thin 1 x 3 with Axle Holes,,6632.dat,16,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Axle 12L,,3708.dat,5,locomotion/klann,Any color. BrickLink ID not verified
+,,4519,Technic Axle 3L,,4519.dat,2,locomotion/klann,Any color
+,,3649,Technic Gear 40 Tooth,,3649.dat,4,locomotion/klann,Any color
+,,10928,Technic Gear 8 Tooth,,10928.dat,2,locomotion/klann,Any color
+,,3713,Technic Bush,,3713.dat,28,locomotion/klann,Any color
+,,4265c,Technic Half Bush,,32123b.dat,8,locomotion/klann,Any color
+,,2780,Technic Pin 2L with Friction,,2780.dat,162,locomotion/klann,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,22,locomotion/klann,Any color
+,,32525,Technic Liftarm Thick 1 x 11,,32525.dat,16,locomotion/klann,Any color
+,,40490,Technic Liftarm Thick 1 x 9,,40490.dat,26,locomotion/klann,Any color
+,,32524,Technic Liftarm Thick 1 x 7,,32524.dat,24,locomotion/klann,Any color
+,,32316,Technic Liftarm Thick 1 x 5,,32316.dat,12,locomotion/klann,Any color
+,,23948,Technic Axle 11L,,23948.dat,4,locomotion/klann,Any color
+,,43093,Technic Axle Pin with Friction,,43093.dat,8,locomotion/klann,Any color
+,,3673,Technic Pin 2L without Friction,,3673.dat,32,locomotion/klann,Any color
+,,,"Technic Liftarm Thick Bent 53.13 degrees, 7 - 3",,32271.dat,8,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 2,,43857.dat,4,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Cross Block 1 x 3 (Axle/Pin/Axle),,32184.dat,14,locomotion/klann,Any color. BrickLink ID not verified
+,,,"Technic Axle Connector, Smooth",,59443.dat,1,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Axle 2L Notched,,32062.dat,15,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Axle 5L,,32073.dat,6,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Axle 8L,,3707.dat,4,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Axle 16L,,50451.dat,1,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Tooth 1 x 3 with Axle Hole,,41669.dat,21,locomotion/klann,Any color. BrickLink ID not verified
+,,,Blade 16.5L with Teeth,,54272.dat,2,locomotion/klann,Any color. BrickLink ID not verified
+,,,Blade 12L Curved,,44033.dat,1,locomotion/klann,Any color. BrickLink ID not verified
+,,,Circular Saw with Axle 6L,,40341.dat,2,locomotion/klann,Any color. BrickLink ID not verified
+,,,Brick 4 x 3 with Skull Relief and 2 Pins,,47990.dat,1,locomotion/klann,Any color. BrickLink ID not verified
+,,,Exhaust Pipe with Pin,,40620.dat,12,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Engine Cylinder Head,,2850b.dat,8,locomotion/klann,Any color. BrickLink ID not verified

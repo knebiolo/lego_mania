@@ -1,0 +1,18 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32526,Technic Liftarm Thick L-Shape 3 x 5,,32526.dat,2,locomotion/klann,Any color
+,,64179,Technic Frame 5 x 7 Open Center,,64179.dat,3,locomotion/klann,Any color
+,,,Technic Liftarm Thin 1 x 3 with Axle Holes,,6632.dat,4,locomotion/klann,Any color. BrickLink ID not verified
+,,3649,Technic Gear 40 Tooth,,3649.dat,1,locomotion/klann,Any color
+,,3648,Technic Gear 24 Tooth,,3648b.dat,1,locomotion/klann,Any color
+,,10928,Technic Gear 8 Tooth,,10928.dat,1,locomotion/klann,Any color
+,,3713,Technic Bush,,3713.dat,8,locomotion/klann,Any color
+,,2780,Technic Pin 2L with Friction,,2780.dat,38,locomotion/klann,Any color
+,,32525,Technic Liftarm Thick 1 x 11,,32525.dat,8,locomotion/klann,Any color
+,,40490,Technic Liftarm Thick 1 x 9,,40490.dat,2,locomotion/klann,Any color
+,,32524,Technic Liftarm Thick 1 x 7,,32524.dat,6,locomotion/klann,Any color
+,,32316,Technic Liftarm Thick 1 x 5,,32316.dat,4,locomotion/klann,Any color
+,,23948,Technic Axle 11L,,23948.dat,1,locomotion/klann,Any color
+,,3673,Technic Pin 2L without Friction,,3673.dat,8,locomotion/klann,Any color
+,,,Technic Axle 16L,,50451.dat,1,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Pin 3L without Friction,,32556.dat,2,locomotion/klann,Any color. BrickLink ID not verified
+,,,Technic Axle Pin without Friction,,3749.dat,2,locomotion/klann,Any color. BrickLink ID not verified
