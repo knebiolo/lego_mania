@@ -1,0 +1,18 @@
+# Normalize text files to LF in the repository.
+* text=auto
+
+# LDraw files are text; check out with CRLF, the LDraw convention.
+*.ldr text eol=crlf
+*.mpd text eol=crlf
+*.dat text eol=crlf
+
+*.csv text
+*.md  text
+*.py  text diff=python
+
+# Binary artifacts: no line-ending conversion, text diff, or merge.
+*.io  binary
+*.pdf binary
+*.png binary
+
+# Git LFS is intentionally not enabled. See docs/architecture.md.
