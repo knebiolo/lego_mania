@@ -14,6 +14,11 @@ Run from the repository root.
 | Script | Makes | Time |
 | --- | --- | --- |
 | `tools/ldraw/bench_legs.py` | Both leg pairs | About 3 min |
+| `tools/ldraw/heavy_leg.py` | Large Jansen load-test leg | About 5 min |
+| `tools/ldraw/folding_pair.py` | Folding pair and vehicle layout | Over 10 min; run in the background |
+| `tools/kinematics/jansen_strength.py` | Link forces; large legs held at both ends (`--search`) | Seconds; minutes with `--search` |
+| `tools/ldraw/shredder_slim.py`, `shredder.py` | Shredder ground drones | Under 2 min |
+| `tools/ldraw/launch_rack.py` | Shredder launch rack | About 3 min |
 | `tools/ldraw/gearboxes.py` | Both gearboxes; solves ratios from the placed gears | Under 2 min |
 | `tools/ldraw/crab_walk_rig.py` | Outrigger rig. **Also the shared library** for placing, checking, and drawing parts | A few min |
 | `tools/ldraw/war_walker.py` | War walker | About 20 min |

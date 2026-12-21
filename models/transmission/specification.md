@@ -64,7 +64,7 @@ Two gearboxes have been modelled, both with mechanical reverse. They replace the
 
 Ratio is input speed divided by output speed. In the four-speed, the output turns against the input when going forward.
 
-**Recommendation:** build the three-speed first. It has fewer meshes and needs one shift motor, which leaves an EV3 motor free for steering.
+**Selected: the three-speed** (owner, 2026-12-19), because it needs only one shift motor. The four-speed is kept as an alternative.
 
 ![Three-speed gearbox](three_speed.png)
 

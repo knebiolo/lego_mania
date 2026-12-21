@@ -220,7 +220,7 @@ class Library:
             t = line.split()
             if t and t[0] == "9":
                 rows.append([float(v) for v in t[2:17]])
-        a = np.array(rows)
+        a = np.array(rows).reshape(-1, 15)  # a part may have a single box
         return a[:, :9].reshape(-1, 3, 3), a[:, 9:12], a[:, 12:15] + STUDIO_SKIN - SKIN
 
 
@@ -336,6 +336,8 @@ def write_ldraw(model, path, title="Outrigger crab-walk test rig", script="crab_
 
 def write_bom(model, path, subsystem="outriggers"):
     counts = Counter(part for part, *_ in model.parts)
+    if set(counts) - set(PARTS):
+        raise SystemExit("No description for: {}".format(sorted(set(counts) - set(PARTS))))
     with open(path, "w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow(["lego_design_id", "lego_element_id", "bricklink_part_id", "description",

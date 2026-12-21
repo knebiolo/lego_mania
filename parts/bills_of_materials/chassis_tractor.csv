@@ -1,0 +1,52 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32526,Technic Liftarm Thick L-Shape 3 x 5,,32526.dat,6,chassis,Any color
+,,,Technic Axle 12L,,3708.dat,11,chassis,Any color. BrickLink ID not verified
+,,,Technic Axle 10L,,3737.dat,9,chassis,Any color. BrickLink ID not verified
+,,4519,Technic Axle 3L,,4519.dat,10,chassis,Any color
+,,3648,Technic Gear 24 Tooth,,3648b.dat,4,chassis,Any color
+,,32269,Technic Gear 20 Tooth Double Bevel,,32269.dat,3,chassis,Any color
+,,3713,Technic Bush,,3713.dat,29,chassis,Any color
+,,4265c,Technic Half Bush,,32123b.dat,4,chassis,Any color
+,,2780,Technic Pin 2L with Friction,,2780.dat,39,chassis,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,21,chassis,Any color
+,,11949,Technic Steering Hub with 2 Ball Joint Arms,,11949.dat,6,chassis,Any color
+,,35189,Technic Steering Hub with Brake Disc and 3 Pin Holes,,35189.dat,6,chassis,Any color
+,,92906,Technic CV Joint Cup,,92906.dat,6,chassis,Any color
+,,56908,Wheel 43.2 x 26 Technic with 6 Pin Holes,,56908.dat,6,chassis,Any color
+,,18450,Tire 81.6 x 44 R,,18450.dat,6,chassis,Any color
+,,6536,Technic Cross Block 1 x 2 (Axle/Pin),,6536.dat,5,chassis,Any color
+,,3749,Technic Axle Pin without Friction,,3749.dat,7,chassis,Any color
+,,,Technic Steering Link 6L,,2739a.dat,6,chassis,Any color. BrickLink ID not verified
+,,,Technic Universal Joint 3L,,61903.dat,6,chassis,Any color. BrickLink ID not verified
+,,,Technic Shock Absorber 6.5L,,73129.dat,6,chassis,Any color. BrickLink ID not verified
+,,,Technic Axle 4L,,3705.dat,14,chassis,Any color. BrickLink ID not verified
+,,57515,Technic Suspension Arm 2 x 6,,57515.dat,12,chassis,Any color
+,,6628,Technic Pin Towball with Friction,,6628.dat,18,chassis,Any color
+,,,Technic Axle 2L Notched,,32062.dat,26,chassis,Any color. BrickLink ID not verified
+,,62821,Technic Differential with 28 Tooth Bevel Gear,,62821.dat,3,chassis,Any color
+,,,Technic Gear 12 Tooth Bevel,,6589.dat,12,chassis,Any color. BrickLink ID not verified
+,,,Technic Gear Rack 1 x 14 with Bottom Beam,,18942.dat,1,chassis,Any color. BrickLink ID not verified
+,,32270,Technic Gear 12 Tooth Double Bevel,,32270.dat,5,chassis,Any color
+,,40490,Technic Liftarm Thick 1 x 9,,40490.dat,29,chassis,Any color
+,,,Technic Liftarm Thick 1 x 5,,32316.dat,6,chassis,Any color. BrickLink ID not verified
+,,32523,Technic Liftarm Thick 1 x 3,,32523.dat,27,chassis,Any color
+,,,Technic Axle 5L,,32073.dat,5,chassis,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 1,,18654.dat,1,chassis,Any color. BrickLink ID not verified
+,,94925,Technic Gear 16 Tooth,,94925.dat,3,chassis,Any color
+,,18946,Technic Gear 16 Tooth with Clutch on Both Sides,,18946.dat,1,chassis,Any color
+,,35185,Technic Gear 20 Tooth Double Bevel with Clutch on Both Sides,,35185.dat,3,chassis,Any color
+,,18947,Technic Driving Ring 3L,,18947.dat,2,chassis,Any color
+,,18948,Technic Axle Joiner 3L with Ridges for Driving Ring,,18948.dat,2,chassis,Any color
+,,35188,Technic Changeover Rotary Catch,,35188.dat,2,chassis,Any color
+,,59443,Technic Axle Connector 2L,,59443.dat,37,chassis,Any color
+,,,Technic Axle 8L,,3707.dat,6,chassis,Any color. BrickLink ID not verified
+,,,Technic Axle 11L,,23948.dat,4,chassis,Any color. BrickLink ID not verified
+,,,Technic Axle 16L,,50451.dat,2,chassis,Any color. BrickLink ID not verified
+,,,Technic Gear 16 Tooth,,4019.dat,3,chassis,Any color. BrickLink ID not verified
+,,,Technic Axle 7L,,44294.dat,1,chassis,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 11,,32525.dat,3,chassis,Any color. BrickLink ID not verified
+,,32034,Technic Angle Connector #2 (180 degree),,32034.dat,1,chassis,Any color
+,,32192,Technic Angle Connector #4 (135 degree),,32192.dat,8,chassis,Any color
+,,32014,Technic Angle Connector #6 (90 degree),,32014.dat,12,chassis,Any color
+,,,Technic Liftarm Thick 1 x 13,,41239.dat,3,chassis,Any color. BrickLink ID not verified
+,,,Technic Axle 6L,,3706.dat,2,chassis,Any color. BrickLink ID not verified

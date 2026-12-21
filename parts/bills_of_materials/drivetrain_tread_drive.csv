@@ -1,0 +1,19 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32278,Technic Liftarm Thick 1 x 15,,32278.dat,8,drivetrain,Any color
+,,4519,Technic Axle 3L,,4519.dat,3,drivetrain,Any color
+,,3648,Technic Gear 24 Tooth,,3648b.dat,3,drivetrain,Any color
+,,3713,Technic Bush,,3713.dat,16,drivetrain,Any color
+,,4265c,Technic Half Bush,,32123b.dat,10,drivetrain,Any color
+,,2780,Technic Pin 2L with Friction,,2780.dat,2,drivetrain,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,10,drivetrain,Any color
+,,62821,Technic Differential with 28 Tooth Bevel Gear,,62821.dat,2,drivetrain,Any color
+,,,Technic Gear 12 Tooth Bevel,,6589.dat,8,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Gear 16 Tooth,,4019.dat,4,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Sprocket Wheel 40.4 mm,,57519.dat,4,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Link Tread Wide,,57518.dat,52,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Cross Block 1 x 2 (Axle/Pin),,6536.dat,2,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 2,,43857.dat,4,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 3,,32523.dat,4,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Axle 4L,,3705.dat,4,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Axle 8L,,3707.dat,4,drivetrain,Any color. BrickLink ID not verified
+,,,Technic Axle 7L,,44294.dat,2,drivetrain,Any color. BrickLink ID not verified

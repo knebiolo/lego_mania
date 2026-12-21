@@ -1,0 +1,16 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,2780,Technic Pin 2L with Friction,,2780.dat,3,steering,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,3,steering,Any color
+,,11949,Technic Steering Hub with 2 Ball Joint Arms,,11949.dat,1,steering,Any color
+,,35189,Technic Steering Hub with Brake Disc and 3 Pin Holes,,35189.dat,1,steering,Any color
+,,92906,Technic CV Joint Cup,,92906.dat,1,steering,Any color
+,,56908,Wheel 43.2 x 26 Technic with 6 Pin Holes,,56908.dat,1,steering,Any color
+,,18450,Tire 81.6 x 44 R,,18450.dat,1,steering,Any color
+,,,Technic Steering Link 6L,,2739a.dat,1,steering,Any color. BrickLink ID not verified
+,,,Technic Universal Joint 3L,,61903.dat,1,steering,Any color. BrickLink ID not verified
+,,,Technic Shock Absorber 6.5L,,73129.dat,1,steering,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 2,,43857.dat,3,steering,Any color. BrickLink ID not verified
+,,,Technic Axle Towball,,2736.dat,1,steering,Any color. BrickLink ID not verified
+,,,Technic Axle 4L,,3705.dat,2,steering,Any color. BrickLink ID not verified
+,,57515,Technic Suspension Arm 2 x 6,,57515.dat,2,steering,Any color
+,,6628,Technic Pin Towball with Friction,,6628.dat,2,steering,Any color

@@ -8,6 +8,7 @@
 | Drivetrain | `models/drivetrain/` | Differentials, driveshafts, final drive |
 | Chassis | `models/chassis/` | Modular structure carrying the other subsystems |
 | Steering | `models/steering/` | Conventional and alternative steering |
+| Engine | `models/engine/` | Fake piston engine (the W16), blowers and headers, for show |
 | Locomotion | `models/locomotion/klann/`, `models/locomotion/jansen/` | Walking linkages and crab walking |
 | Crane | `models/crane/` | Articulated and telescoping crane |
 | Outriggers | `models/outriggers/` | Deployable stabilizers |

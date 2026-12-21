@@ -20,6 +20,7 @@ A remote-controlled, post-apocalyptic road warrior machine in LEGO Technic. For 
 
 - LEGO MINDSTORMS Education EV3 core set (45544) and expansion set: 2 Large Motors, 1 Medium Motor, 2 touch sensors, 1 color, 1 gyro, and 4 reported as infrared.
 - Nonprogrammable third-party motors, and a large stock of beams.
+- Drive motor (Kevin, 2026-12-20): a clone of the Power Functions XL motor (LEGO 8882; LDraw 58121), on/off only, PF plug. Genuine XL is 5 x 5 x 6L by its LDraw geometry; the clone's size is UNVERIFIED.
 - Transmission parts on order are in [procurement.csv](../../parts/procurement.csv). Stock is in [inventory.csv](../../parts/inventory.csv).
 
 ## Permissions

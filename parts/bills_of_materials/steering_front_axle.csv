@@ -1,0 +1,27 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32526,Technic Liftarm Thick L-Shape 3 x 5,,32526.dat,2,steering,Any color
+,,4519,Technic Axle 3L,,4519.dat,2,steering,Any color
+,,3713,Technic Bush,,3713.dat,2,steering,Any color
+,,4265c,Technic Half Bush,,32123b.dat,9,steering,Any color
+,,2780,Technic Pin 2L with Friction,,2780.dat,6,steering,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,7,steering,Any color
+,,11949,Technic Steering Hub with 2 Ball Joint Arms,,11949.dat,2,steering,Any color
+,,35189,Technic Steering Hub with Brake Disc and 3 Pin Holes,,35189.dat,2,steering,Any color
+,,92906,Technic CV Joint Cup,,92906.dat,2,steering,Any color
+,,56908,Wheel 43.2 x 26 Technic with 6 Pin Holes,,56908.dat,2,steering,Any color
+,,18450,Tire 81.6 x 44 R,,18450.dat,2,steering,Any color
+,,,Technic Steering Link 6L,,2739a.dat,2,steering,Any color. BrickLink ID not verified
+,,,Technic Universal Joint 3L,,61903.dat,2,steering,Any color. BrickLink ID not verified
+,,,Technic Shock Absorber 6.5L,,73129.dat,2,steering,Any color. BrickLink ID not verified
+,,,Technic Axle 4L,,3705.dat,6,steering,Any color. BrickLink ID not verified
+,,57515,Technic Suspension Arm 2 x 6,,57515.dat,4,steering,Any color
+,,6628,Technic Pin Towball with Friction,,6628.dat,6,steering,Any color
+,,62821,Technic Differential with 28 Tooth Bevel Gear,,62821.dat,1,steering,Any color
+,,,Technic Gear 12 Tooth Bevel,,6589.dat,4,steering,Any color. BrickLink ID not verified
+,,,Technic Gear Rack 1 x 14 with Bottom Beam,,18942.dat,1,steering,Any color. BrickLink ID not verified
+,,,Technic Gear 12 Tooth Double Bevel,,32270.dat,1,steering,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 9,,40490.dat,5,steering,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 5,,32316.dat,2,steering,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 3,,32523.dat,5,steering,Any color. BrickLink ID not verified
+,,,Technic Axle 5L,,32073.dat,4,steering,Any color. BrickLink ID not verified
+,,,Technic Liftarm Thick 1 x 1,,18654.dat,1,steering,Any color. BrickLink ID not verified

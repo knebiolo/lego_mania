@@ -1,0 +1,14 @@
+lego_design_id,lego_element_id,bricklink_part_id,description,color,ldraw_part_file,quantity_required,subsystem,notes
+,,32278,Technic Liftarm Thick 1 x 15,,32278.dat,16,locomotion/jansen,Any color
+,,,Technic Liftarm Thin 1 x 3 with Axle Holes,,6632.dat,16,locomotion/jansen,Any color. BrickLink ID not verified
+,,3649,Technic Gear 40 Tooth,,3649.dat,6,locomotion/jansen,Any color
+,,3713,Technic Bush,,3713.dat,20,locomotion/jansen,Any color
+,,4265c,Technic Half Bush,,32123b.dat,16,locomotion/jansen,Any color
+,,6558,Technic Pin 3L with Friction,,6558.dat,12,locomotion/jansen,Any color
+,,40490,Technic Liftarm Thick 1 x 9,,40490.dat,36,locomotion/jansen,Any color
+,,32524,Technic Liftarm Thick 1 x 7,,32524.dat,48,locomotion/jansen,Any color
+,,3673,Technic Pin 2L without Friction,,3673.dat,8,locomotion/jansen,Any color
+,,,Technic Axle 5L,,32073.dat,20,locomotion/jansen,Any color. BrickLink ID not verified
+,,50451,Technic Axle 16L,,50451.dat,2,locomotion/jansen,Any color
+,,,Technic Pin 3L without Friction,,32556.dat,24,locomotion/jansen,Any color. BrickLink ID not verified
+,,,Technic Axle 9L,,60485.dat,6,locomotion/jansen,Any color. BrickLink ID not verified
